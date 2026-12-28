@@ -1,0 +1,25 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Raw datasets
+data/
+*.xlsx
+*.csv
+*.zip
+
+# Credentials
+.env
+.env.*
+*.pem
+
+# Local VS Code settings
+.vscode/settings.json
+
+# Power BI development files
+*.pbix
+
+# Operating system files
+.DS_Store
+Thumbs.db
